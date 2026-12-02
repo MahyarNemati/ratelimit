@@ -3,7 +3,7 @@ module github.com/MahyarNemati/ratelimit
 go 1.24.7
 
 require (
-	github.com/alicebob/miniredis/v2 v2.40.0
+	github.com/alicebob/miniredis/v2 v2.41.0
 	github.com/redis/go-redis/v9 v9.17.0
 )
 
